@@ -1,0 +1,8 @@
+Agent1(RED),Agent2(BLUE),#Games,Time(s),Moves,RED Wins,BLUE Wins,RED Winrate,BLUE Winrate,Depth
+Minimax(combined),RandomAI,10,71.06,1013,9,1,90.0,10.0,1
+Minimax(combined),RandomAI,10,48.6,1007,7,3,70.0,30.0,2
+Minimax(combined),RandomAI,10,50.39,1023,1,9,10.0,90.0,3
+Minimax(combined),RandomAI,10,52.33,995,5,5,50.0,50.0,4
+Minimax(combined),RandomAI,10,52.8,1009,5,5,50.0,50.0,5
+Minimax(combined),RandomAI,10,52.86,1004,4,6,40.0,60.0,6
+Minimax(combined),RandomAI,10,56.91,1012,4,6,40.0,60.0,7

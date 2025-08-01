@@ -1,0 +1,7 @@
+Agent1(RED),Agent2(BLUE),#Games,Time(s),Moves,RED Wins,BLUE Wins,RED Winrate,BLUE Winrate,Depth
+Minimax(control_over_different_regions),RandomAI,10,29.89,996,4,6,40.0,60.0,4
+Minimax(chain_reaction_potential_value),RandomAI,10,22.38,1001,7,3,70.0,30.0,4
+Minimax(critical_mass_proximity),RandomAI,10,5.03,1021,5,5,50.0,50.0,4
+Minimax(weighted_position),RandomAI,10,4.88,992,4,6,40.0,60.0,4
+Minimax(orbs_count),RandomAI,10,3.97,1004,6,4,60.0,40.0,4
+Minimax(combined),RandomAI,10,50.1,995,7,3,70.0,30.0,4

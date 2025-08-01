@@ -1,0 +1,15 @@
+Criterion: IG
+Max Depth: 5
+Dataset: ../adult.data
+Iterations: 20
+Successful Iterations: 1
+
+Results:
+Iteration 1: Accuracy=0.7956, Depth=12, Nodes=23874
+
+Result:
+Mean Accuracy: 0.7956
+Mean Tree Depth: 12.0000
+Mean Node Count: 23874.0000
+Min Accuracy: 0.7956
+Max Accuracy: 0.7956
